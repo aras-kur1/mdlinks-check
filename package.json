@@ -1,0 +1,19 @@
+{
+  "name": "mdlinks-check",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Check relative links in Markdown files and report missing targets.",
+  "author": "Tessa Dawson",
+  "license": "MIT",
+  "bin": {
+    "mdlinks": "src/cli.ts"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
